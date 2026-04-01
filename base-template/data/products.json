@@ -1,0 +1,43 @@
+{
+  "items": [
+    {
+      "name": "Sample Product 1",
+      "description": "This is a sample product description. Replace with actual product details.",
+      "price": "DM for Price",
+      "sizes": "",
+      "photo": "",
+      "badge": "Bestseller",
+      "fabric": "",
+      "occasion": "",
+      "stock": "",
+      "featured": false,
+      "whatsapp": "918129651993"
+    },
+    {
+      "name": "Sample Product 2",
+      "description": "This is a sample product description. Replace with actual product details.",
+      "price": "DM for Price",
+      "sizes": "",
+      "photo": "",
+      "badge": "New Arrival",
+      "fabric": "",
+      "occasion": "",
+      "stock": "",
+      "featured": false,
+      "whatsapp": "918129651993"
+    },
+    {
+      "name": "Sample Product 3",
+      "description": "This is a sample product description. Replace with actual product details.",
+      "price": "DM for Price",
+      "sizes": "",
+      "photo": "",
+      "badge": "",
+      "fabric": "",
+      "occasion": "",
+      "stock": "",
+      "featured": false,
+      "whatsapp": "918129651993"
+    }
+  ]
+}

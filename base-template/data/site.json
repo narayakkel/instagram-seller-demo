@@ -1,0 +1,36 @@
+{
+  "brand_photo": "",
+  "journal": [],
+  "marquee_items": [
+    { "text": "New Arrivals" },
+    { "text": "Trending Now" },
+    { "text": "Best Sellers" },
+    { "text": "Shop Collection" }
+  ],
+  "countdown_enabled": false,
+  "countdown_label": "Sale ends in",
+  "countdown_date": "",
+  "footer_collections": [
+    { "name": "New Arrivals" },
+    { "name": "Best Sellers" },
+    { "name": "Trending" },
+    { "name": "All Products" }
+  ],
+  "site_url": "https://yourstore.com",
+  "instagram_handle": "@yourstore",
+  "catalogue_enabled": false,
+  "catalogue_mode": "manual",
+  "catalogue_heading": "Explore Our Full Collection",
+  "catalogue_subtext": "Get our latest catalogue with all designs and prices sent directly to your WhatsApp.",
+  "catalogue_message": "Hi! I'd like to receive your full catalogue. Please send it to me. Thank you!",
+  "trust_badges": [
+    { "icon": "check", "text": "100% Original" },
+    { "icon": "shield", "text": "Safe Packaging" },
+    { "icon": "truck", "text": "Pan India Delivery" },
+    { "icon": "heart", "text": "Made with Care" }
+  ],
+  "video_enabled": false,
+  "video_url": "",
+  "video_heading": "Our Story",
+  "video_subtext": "Watch our brand story."
+}
